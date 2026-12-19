@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "travelreadz Budget Planner",
+  "short_name": "travelreadz",
+  "description": "Plan your trip budget, split costs between travelers and track what you actually spend.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F7F3",
+  "theme_color": "#F8F7F3",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
